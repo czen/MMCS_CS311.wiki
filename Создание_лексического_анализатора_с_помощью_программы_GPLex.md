@@ -3,6 +3,7 @@
 ### Разработка лексических анализаторов с помощью программы GPLex
 
 GPLex - программа для автоматической генерации сканеров (лексических анализаторов)
+[GPLex на github](https://github.com/KommuSoft/Gardens-Point-LEX)
 
 Комплект для практического занятия [скачиваем отсюда](http://pascalabc.net/downloads/CompilerConstruction/GPLexProject.zip). Состав:
 
