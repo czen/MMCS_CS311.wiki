@@ -7,8 +7,8 @@
 -   Для автоматического создания парсера создаются файлы SimpleLex.lex (описание лексического анализатора) и SimpleYacc.y (описание синтаксического анализатора).
 -   Код лексического и синтаксического анализаторов создаются на C\# запуском командного файла generateParserScanner.bat со следующим содержимым:
 
-`gplex.exe /unicode SimpleLex.lex`
-`gppg.exe /no-lines /gplex SimpleYacc.y`
+`gplex.exe /unicode SimpleLex.lex`  
+`gppg.exe /no-lines /gplex SimpleYacc.y`  
 
 Параметр /gplex здесь означает, что gppg работает в связке с gplex.
 
@@ -61,11 +61,11 @@ cycle   : CYCLE expr statement
 
 #### Формат .y-файла
 
-`Определения`
-`%%`
-`Правила`
-`%%`
-`Пользовательский код`
+`Определения`  
+`%%`  
+`Правила`  
+`%%`  
+`Пользовательский код`  
 
 ### Комментарии к файлу SimpleYacc.y
 
