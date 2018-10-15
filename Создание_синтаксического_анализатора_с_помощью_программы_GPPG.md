@@ -303,14 +303,4 @@ namespace SimpleCompiler
 
 Обратить внимание на леворекурсивность этой грамматики.
 
-### Индивидуальные задания (раздел в разработке)
-
-- Дополнить грамматику языка конструкций function(arglist) [varlist] begin statement end; включая оператор return expr 
-где varlist имеет вид var a,b,c; и agrlit имеет вид a,b,c **(10 баллов)**
-- Дополнить грамматику языка конструкцией лямбда-функции (arglist) => do statement где arglist имеет вид a,b,c. **(10 баллов)**
-- Дополнить грамматику языка типизированными объявлениями переменных, например int a,b; float c; Допустимые типы- int, char, double, float, bool, string; Реализовать оператор приведения типа (<имя типа>) **(10 баллов)**
-- Дополнить грамматику языка описаниями классов вида class <имя класса> begin <список полей> end поля могут быть переменными или методами, каждое поле должно предваряться квалификаторами public, private или protected **(10 баллов)**
-- [Реализовать синтаксический анализатор языка DOT](https://github.com/czen/MMCS_CS311/wiki/dot_parser): https://en.wikipedia.org/wiki/DOT_(graph_description_language) включая метки вершин, разные типы дуг и т.п. **(40 баллов)**
-- [Реализовать синтаксический анализатор языка EasyFlow](https://github.com/czen/MMCS_CS311/wiki/easyflow_parser). **(40 баллов)**
-- [Реализовать синтаксический анализатор подмножества команд системы LaTeX](https://github.com/czen/MMCS_CS311/wiki/Latex_subset) **(40 баллов)**
-
+### [Индивидуальные задания](https://github.com/czen/MMCS_CS311/wiki/%D0%98%D0%BD%D0%B4%D0%B8%D0%B2%D0%B8%D0%B4%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B7%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F)
